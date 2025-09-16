@@ -1,5 +1,11 @@
+/* ========================================
+   IMPORT FONTS
+======================================== */
 @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 
+/* ========================================
+   GLOBAL STYLES
+======================================== */
 * {
     font-family: 'Poppins', Arial, Helvetica, sans-serif;
     margin: 0;
@@ -8,6 +14,13 @@
     scroll-behavior: smooth;
 }
 
+section {
+    padding: 100px 20px;
+}
+
+/* ========================================
+   HEADER STYLES
+======================================== */
 header {
     background-color: black;
     position: fixed;
@@ -61,102 +74,9 @@ header {
     transform: scale(1.005);
 }
 
-
-
-
-
-
-
-
-/* Projects Section */
-/* Projects Section */
-.Projects {
-  padding: 60px 20px;
-  background: linear-gradient(135deg, #75caee, #d1f1f9);
-  text-align: center;
-  color: #ffffff;
-}
-
-.projects-container {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 25px;
-  max-width: 1100px;
-  margin: 0 auto;
-}
-
-.project-card {
-  background: #fff;
-  border-radius: 20px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-  padding: 20px;
-  display: flex;                 /* Make card a flexbox */
-  flex-direction: column;        /* Vertical stack */
-  justify-content: space-between;/* Push button to bottom */
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-  min-height: 420px;             /* Ensure equal height cards */
-}
-
-.project-card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
-}
-
-.project-card img {
-  width: 100%;
-  height: 180px;
-  object-fit: cover;
-  border-radius: 15px;
-  margin-bottom: 15px;
-}
-
-.project-card h3 {
-  font-size: 1.3em;
-  font-weight: 600;
-  margin: 10px 0;
-  color: #111;
-}
-
-.project-card p {
-  font-size: 0.95em;
-  color: #555;
-  margin-bottom: 20px;
-  line-height: 1.5;
-  flex-grow: 1;  /* Take available space */
-}
-
-.main_button {
-  display: inline-block;
-  padding: 10px 18px;
-  background: #0077ff;
-  color: #fff;
-  border-radius: 30px;
-  text-decoration: none;
-  font-size: 0.95em;
-  transition: background 0.3s ease;
-  align-self: center; /* Keep button centered */
-}
-
-.main_button:hover {
-  background: #005ec2;
-}
-
-
-
-
-
-
-
-
-
-
-
-
-section {
-    padding: 100px 20px;
-}
-
-/* Fixed main section with proper image positioning */
+/* ========================================
+   MAIN HERO SECTION
+======================================== */
 .main {
     width: 100%;
     min-height: 100vh;
@@ -231,12 +151,9 @@ section {
     text-justify: inter-word;
     max-width: 650px;              
     line-height: 1.6;
-    /* Fix for first line spacing */
     hyphens: auto;
     word-spacing: -0.09em;
 }
-
-
 
 .main_button {
     background: linear-gradient(rgb(255, 0, 255), rgb(0, 157, 255));
@@ -263,7 +180,10 @@ section {
     padding-right: 30px;
 }
 
-.title{
+/* ========================================
+   COMMON TITLE STYLES
+======================================== */
+.title {
     display: flex;
     justify-content: center;
     color: blueviolet;
@@ -272,7 +192,7 @@ section {
     margin-bottom: 30px;
 }
 
-.content{
+.content {
     display: flex;
     justify-content: center;
     flex-direction: row;
@@ -280,307 +200,9 @@ section {
     align-items: center;
 }
 
-.Certificate{
-    background-color: #5b7391;
-    justify-content: center;
-    align-items: center;
-    width: 30em;
-    box-shadow: 0 5px 25px rgba(57, 151, 162, 0.15);
-    border-radius: 10px;
-    padding: 25px;
-    margin: 15px;
-    flex-shrink: 0;
-}
-
-.Certificate:hover{
-    transform: scale(1.05);
-    transition: .75s ease;
-}
-
-.AWS {
-    color: #000206;
-    font-size: 9em;
-    text-align: center;
-}
-.Azure {
-    color: #0078D4;
-    font-size: 9em;
-    text-align: center;
-}
-.cer_name {
-    text-align: center;
-}
-
-.cer_name h3 {
-    color: #ffffff;
-    font-size: 1.5em;
-    font-weight: 800;
-    margin: 10px;
-}
-
-.card-link {
-    text-decoration: none;
-    color: inherit;
-    display: inline-block;
-}
-
-.card-link h3 {
-    text-decoration: none !important;
-    border-bottom: none !important;
-    box-shadow: none !important;
-}
-
-/* Improved Courses Section */
-.courses-section {
-    background-color: #000000;
-    padding: 80px 20px;
-}
-
-.courses-container {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 30px;
-    max-width: 1200px;
-    margin: 0 auto;
-}
-
-.course-card {
-    background-color: #ffffff;
-    border-radius: 12px;
-    overflow: hidden;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
-    transition: transform 0.4s ease, box-shadow 0.4s ease;
-    text-decoration: none;
-    color: #333;
-    display: flex;
-    flex-direction: column;
-}
-
-.course-card:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
-}
-
-.course-image {
-    width: 100%;
-    height: 180px;
-    overflow: hidden;
-}
-
-.course-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: transform 0.5s ease;
-}
-
-.course-card:hover .course-image img {
-    transform: scale(1.1);
-}
-
-.course-info {
-    padding: 20px;
-    display: flex;
-    flex-direction: column;
-    flex-grow: 1;
-}
-
-.course-info h3 {
-    font-size: 1.5em;
-    margin-bottom: 10px;
-    color: #333;
-}
-
-.course-info p {
-    color: #666;
-    margin-bottom: 15px;
-    flex-grow: 1;
-}
-
-.course-badge {
-    display: inline-block;
-    background: linear-gradient(to right, #7b4397, #dc2430);
-    color: white;
-    padding: 5px 12px;
-    border-radius: 20px;
-    font-size: 0.8em;
-    font-weight: 600;
-    align-self: flex-start;
-}
-
-.Contact {
-    padding: 80px 20px;
-    background-color: #f7f7f7;
-    text-align: center;
-}
-
-.Contact .title {
-    font-size: 2.2em;
-    font-weight: bold;
-    margin-bottom: 40px;
-    color: #5b2c83;
-}
-
-.contact-container {
-    display: flex;
-    justify-content: center;
-    flex-direction: row; /* Ensures cards are in a row */
-    flex-wrap: nowrap; /* Prevents wrapping to next line */
-    gap: 30px;
-    max-width: 800px;
-    margin: 0 auto;
-}
-
-.contact-card {
-    background-color: #5b7391;
-    padding: 25px;
-    border-radius: 10px;
-    width: 400px;
-    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
-    transition: transform 0.4s ease;
-    overflow-wrap: break-word;
-    word-wrap: break-word;
-}
-
-.contact-card:hover {
-    transform: scale(1.05);
-}
-
-.contact-icon {
-    font-size: 3em;
-    color: #ffffff;
-    margin-bottom: 15px;
-}
-
-.contact-info {
-    color: #ffffff;
-    font-size: 1.2em;
-    font-weight: 600;
-    word-break: break-word;
-    max-width: 100%;
-}
-
-footer {
-    background-color: #333;
-    color: white;
-    text-align: center;
-    padding: 20px;
-    font-size: 0.9em;
-}
-
-/* Responsive design improvements */
-@media (max-width: 992px) {
-    .content-container {
-        flex-direction: column;
-        text-align: center;
-    }
-    
-    .text-container {
-        padding-right: 0;
-        margin-bottom: 40px;
-    }
-    
-    .photo-container {
-        margin-top: 20px;
-    }
-    
-    .Social {
-        justify-content: center;
-        display: flex;
-    }
-}
-
-@media (max-width: 768px) {
-    header {
-        padding: 12px 5%;
-    }
-    
-    .Navigation a {
-        padding-left: 15px;
-        font-size: 1em;
-    }
-    
-    .contact_button {
-        margin-left: 15px;
-        padding: 0.2em 0.8em;
-    }
-    
-    .Certificate {
-        width: 90%;
-    }
-    
-    .courses-container {
-        grid-template-columns: 1fr;
-    }
-    
-    .main h2 span {
-        font-size: 2.5em;
-    }
-    .main h3 {
-        color: #111;                   
-        font-size: 1.8em;              
-        font-weight: 600;              
-        letter-spacing: 0.5px;         
-        margin-top: 15px;
-        margin-bottom: 25px;
-        text-align: justify;
-        text-justify: inter-word;
-        max-width: 650px;              
-        line-height: 1.6;
-        /* Fix for first line spacing */
-        hyphens: auto;
-        word-spacing: -0.09em;
-    }
-
-    /* Make contact cards responsive on smaller screens */
-    .contact-container {
-        flex-direction: column;
-        align-items: center;
-    }
-}
-
-.email-card {
-    width: 350px;
-}
-
-@media (max-width: 480px) {
-    .logo {
-        font-size: 1.4em;
-    }
-    
-    .Navigation a {
-        padding-left: 10px;
-        font-size: 0.9em;
-    }
-    
-    .contact_button {
-        font-size: 1em;
-        padding: 0.2em 0.6em;
-    }
-    
-    .main h2 span {
-        font-size: 2em;
-    }
-    
-    .main h3 {
-        font-size: 1.4em;
-    }
-    
-    .contact-card, .email-card {
-        width: 100%;
-        max-width: 300px;
-    }
-}
-
-
-
-
-
-
-
-
-
-/* Education Section Styles */
+/* ========================================
+   EDUCATION SECTION
+======================================== */
 .education-section {
     max-width: 1200px;
     margin: 0 auto;
@@ -697,65 +319,15 @@ footer {
     font-weight: 600;
 }
 
-/* Responsive Design */
-@media (max-width: 768px) {
-    .education-section .title {
-        font-size: 2em;
-    }
-
-    .education-card {
-        width: 95%;
-        padding: 30px 25px;
-    }
-
-    .education-header {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .education-icon {
-        margin-right: 0;
-        margin-bottom: 15px;
-    }
-
-    .detail-item {
-        flex-direction: column;
-        gap: 5px;
-    }
-
-    .detail-label {
-        min-width: auto;
-        margin-right: 0;
-    }
-}
-
-@media (max-width: 480px) {
-    .education-section {
-        padding: 40px 10px;
-    }
-
-    .education-card {
-        padding: 25px 20px;
-    }
-
-    .education-card h3 {
-        font-size: 1.5em;
-    }
-
-    .detail-value {
-        font-size: 1em;
-    }
-}
-
-
-/* Services Section Styles */
+/* ========================================
+   SERVICES SECTION
+======================================== */
 .services-section {
     max-width: 1200px;
     margin: 0 auto;
     padding: 80px 20px;
     background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
 }
-
 
 .services-subtitle {
     text-align: center;
@@ -911,8 +483,379 @@ footer {
     color: #2c3e50;
 }
 
-/* Responsive Design */
+/* ========================================
+   PROJECTS SECTION
+======================================== */
+.Projects {
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #75caee, #d1f1f9);
+    text-align: center;
+    color: #ffffff;
+}
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.project-card {
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    min-height: 420px;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.project-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.project-card h3 {
+    font-size: 1.3em;
+    font-weight: 600;
+    margin: 10px 0;
+    color: #111;
+}
+
+.project-card p {
+    font-size: 0.95em;
+    color: #555;
+    margin-bottom: 20px;
+    line-height: 1.5;
+    flex-grow: 1;
+}
+
+.main_button {
+    display: inline-block;
+    padding: 10px 18px;
+    background: #0077ff;
+    color: #fff;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 0.95em;
+    transition: background 0.3s ease;
+    align-self: center;
+}
+
+.main_button:hover {
+    background: #005ec2;
+}
+
+/* ========================================
+   CERTIFICATES SECTION
+======================================== */
+.Certificate {
+    background-color: #5b7391;
+    justify-content: center;
+    align-items: center;
+    width: 30em;
+    box-shadow: 0 5px 25px rgba(57, 151, 162, 0.15);
+    border-radius: 10px;
+    padding: 25px;
+    margin: 15px;
+    flex-shrink: 0;
+}
+
+.Certificate:hover {
+    transform: scale(1.05);
+    transition: .75s ease;
+}
+
+.AWS {
+    color: #000206;
+    font-size: 9em;
+    text-align: center;
+}
+
+.Azure {
+    color: #0078D4;
+    font-size: 9em;
+    text-align: center;
+}
+
+.cer_name {
+    text-align: center;
+}
+
+.cer_name h3 {
+    color: #ffffff;
+    font-size: 1.5em;
+    font-weight: 800;
+    margin: 10px;
+}
+
+.card-link {
+    text-decoration: none;
+    color: inherit;
+    display: inline-block;
+}
+
+.card-link h3 {
+    text-decoration: none !important;
+    border-bottom: none !important;
+    box-shadow: none !important;
+}
+
+/* ========================================
+   COURSES SECTION
+======================================== */
+.courses-section {
+    background-color: #000000;
+    padding: 80px 20px;
+}
+
+.courses-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.course-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    text-decoration: none;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+}
+
+.course-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.course-image {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+}
+
+.course-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.course-card:hover .course-image img {
+    transform: scale(1.1);
+}
+
+.course-info {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.course-info h3 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.course-info p {
+    color: #666;
+    margin-bottom: 15px;
+    flex-grow: 1;
+}
+
+.course-badge {
+    display: inline-block;
+    background: linear-gradient(to right, #7b4397, #dc2430);
+    color: white;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8em;
+    font-weight: 600;
+    align-self: flex-start;
+}
+
+/* ========================================
+   CONTACT SECTION
+======================================== */
+.Contact {
+    padding: 80px 20px;
+    background-color: #f7f7f7;
+    text-align: center;
+}
+
+.Contact .title {
+    font-size: 2.2em;
+    font-weight: bold;
+    margin-bottom: 40px;
+    color: #5b2c83;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 30px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.contact-card {
+    background-color: #5b7391;
+    padding: 25px;
+    border-radius: 10px;
+    width: 400px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+    transition: transform 0.4s ease;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}
+
+.contact-card:hover {
+    transform: scale(1.05);
+}
+
+.contact-icon {
+    font-size: 3em;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.contact-info {
+    color: #ffffff;
+    font-size: 1.2em;
+    font-weight: 600;
+    word-break: break-word;
+    max-width: 100%;
+}
+
+.email-card {
+    width: 350px;
+}
+
+/* ========================================
+   FOOTER
+======================================== */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9em;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+/* Large Tablets and Small Desktops */
+@media (max-width: 992px) {
+    .content-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .text-container {
+        padding-right: 0;
+        margin-bottom: 40px;
+    }
+    
+    .photo-container {
+        margin-top: 20px;
+    }
+    
+    .Social {
+        justify-content: center;
+        display: flex;
+    }
+}
+
+/* Tablets */
 @media (max-width: 768px) {
+    /* Header */
+    header {
+        padding: 12px 5%;
+    }
+    
+    .Navigation a {
+        padding-left: 15px;
+        font-size: 1em;
+    }
+    
+    .contact_button {
+        margin-left: 15px;
+        padding: 0.2em 0.8em;
+    }
+    
+    /* Main Section */
+    .main h2 span {
+        font-size: 2.5em;
+    }
+    
+    .main h3 {
+        color: #111;                   
+        font-size: 1.8em;              
+        font-weight: 600;              
+        letter-spacing: 0.5px;         
+        margin-top: 15px;
+        margin-bottom: 25px;
+        text-align: justify;
+        text-justify: inter-word;
+        max-width: 650px;              
+        line-height: 1.6;
+        hyphens: auto;
+        word-spacing: -0.09em;
+    }
+    
+    /* Education Section */
+    .education-section .title {
+        font-size: 2em;
+    }
+
+    .education-card {
+        width: 95%;
+        padding: 30px 25px;
+    }
+
+    .education-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .education-icon {
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+
+    .detail-item {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .detail-label {
+        min-width: auto;
+        margin-right: 0;
+    }
+    
+    /* Services Section */
     .services-section {
         padding: 60px 15px;
     }
@@ -940,9 +883,66 @@ footer {
         height: 60px;
         font-size: 28px;
     }
+    
+    /* Other Sections */
+    .Certificate {
+        width: 90%;
+    }
+    
+    .courses-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .contact-container {
+        flex-direction: column;
+        align-items: center;
+    }
 }
 
+/* Mobile Phones */
 @media (max-width: 480px) {
+    /* Header */
+    .logo {
+        font-size: 1.4em;
+    }
+    
+    .Navigation a {
+        padding-left: 10px;
+        font-size: 0.9em;
+    }
+    
+    .contact_button {
+        font-size: 1em;
+        padding: 0.2em 0.6em;
+    }
+    
+    /* Main Section */
+    .main h2 span {
+        font-size: 2em;
+    }
+    
+    .main h3 {
+        font-size: 1.4em;
+    }
+    
+    /* Education Section */
+    .education-section {
+        padding: 40px 10px;
+    }
+
+    .education-card {
+        padding: 25px 20px;
+    }
+
+    .education-card h3 {
+        font-size: 1.5em;
+    }
+
+    .detail-value {
+        font-size: 1em;
+    }
+    
+    /* Services Section */
     .services-section {
         padding: 40px 10px;
     }
@@ -957,5 +957,11 @@ footer {
     
     .service-description {
         font-size: 0.95em;
+    }
+    
+    /* Contact Section */
+    .contact-card, .email-card {
+        width: 100%;
+        max-width: 300px;
     }
 }
